@@ -1,0 +1,15 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "java",
+			"name": "Run Flappy Bird",
+			"request": "launch",
+			"mainClass": "main.App",
+			"classPaths": [
+		  		"${workspaceFolder}/bin",
+		  		"${workspaceFolder}/lib/*"
+			]
+		}
+	]
+}

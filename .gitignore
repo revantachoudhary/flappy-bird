@@ -1,0 +1,25 @@
+# Java build output
+bin/
+out/
+target/
+*.class
+
+# SQLite databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Node.js artifacts
+node_modules/
+npm-debug.log*
+
+# IDE-specific files
+.idea/
+*.iml
+
+# OS-generated files
+.DS_Store
+Thumbs.db
